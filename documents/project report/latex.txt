@@ -1,0 +1,2306 @@
+  \documentclass[10pt,a4paper]{report}
+\usepackage[top=50pt,bottom=50pt,left=60pt,right=70pt]{geometry}
+\usepackage{graphicx}
+\usepackage{indentfirst}
+\usepackage{pslatex}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage[document]{ragged2e}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{sectsty}
+\usepackage[titletoc]{appendix}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{amssymb}
+\usepackage{siunitx}
+\usepackage[inline]{enumitem}
+\usepackage{multicol}
+\usepackage{makecell}
+\usepackage{subcaption}
+\usepackage{multirow}
+\usepackage{subcaption}
+\usepackage[titletoc]{appendix}
+
+
+\graphicspath{ {images/} }
+
+
+\title{ SYSTEM}
+
+\author{\\  \\ }
+
+\renewcommand\cftchapfont{\large\bfseries}
+\renewcommand\cftsecfont{\large}
+\renewcommand\cftfigfont{\large}
+\renewcommand\cfttabfont{\large}
+
+\renewcommand\cftchappagefont{\large\bfseries}
+\renewcommand\cftsecpagefont{\large}
+
+\renewcommand\cftchapafterpnum{\vskip20pt}
+\renewcommand\cftsecafterpnum{\vskip20pt}
+\renewcommand\cftsubsecafterpnum{\vskip16pt}
+\renewcommand\cftfigafterpnum{\vskip16pt\par}
+\renewcommand\cfttabafterpnum{\vskip16pt\par}
+
+\sectionfont{\Large\mdseries}
+\subsectionfont{\large\mdseries}
+\chapternumberfont{\LARGE\mdseries}
+\chaptertitlefont{\huge}
+
+
+\begin{document}
+
+
+\begin{titlepage}
+\begin{center}
+\line(1,0){400}\\
+[0.20in]
+\Large\bfseries\textbf\ttfamily{ MOBILE APPLICATION FREEZE AND ALERT SYSTEM
+}\\
+
+
+\line(1,0){400}\\
+[1cm]
+\textsc{\large\mdseries A MINI PROJECT  REPORT}\\
+
+\textsc{\large\itshape\mdseries by}\\
+[0.30cm]
+\textsc{\large ATHUL JINO(VJC23CS053)}\\
+\textsc{\large DAWN BABY(VJC23CS070)}\\
+\textsc{\large GEORGE RAJU(VJC23CS092)}\\
+\vspace{0.6cm}
+\textsc{\large\itshape\mdseries in partial fulfillment for the award of the degree}\\
+[0.30cm]
+\textsc{\large\itshape\mdseries of}\\
+[0.30cm]
+\textsc{\large\bfseries BACHELOR OF TECHNOLOGY}\\
+[0.30cm]
+\textsc{\large\itshape\mdseries in}\\
+[0.30cm]
+\textsc{\large\bfseries COMPUTER SCIENCE AND ENGINEERING}\\
+[0.20cm]
+\textsc{\large\bfseries APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY}\\
+[1.5cm]
+
+\includegraphics[scale=0.60]{vjcet.png}\\
+[1.5cm]
+\textsc{\large\bfseries DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING}\\
+[0.08cm]
+\textsc{\large\bfseries VISWAJYOTHI COLLEGE OF ENGINEERING AND}\\
+[0.08cm]
+\textsc{\large\bfseries TECHNOLOGY, VAZHAKULAM}\\
+[0.08cm]
+\textsc{\large\bfseries MAY 2026}\\
+
+\end{center}
+
+\end{titlepage}
+
+ \newpage
+
+ \begin{center}
+
+\line(1,0){400}\\
+[0.20in]
+\Large\bfseries\textbf\ttfamily{MOBILE APPLICATION FREEZE AND ALERT SYSTEM }\\
+[0.20mm]
+\line(1,0){400}\\
+[0.6cm]
+\textsc{\large\mdseries A MINI PROJECT REPORT}\\
+[0.15cm]
+\textsc{\large\itshape\mdseries by}\\
+[0.15cm]
+
+\textsc{\large ATHUL JINO(VJC23CS053)}\\
+\textsc{\large DAWN BABY(VJC23CS070)}\\
+\textsc{\large GEORGE RAJU(VJC23CS092)}\\
+
+\vspace{0.25cm}
+
+\textsc{\large\itshape\mdseries in partial fulfillment for the award of the degree}\\
+[0.10cm]
+\textsc{\large\itshape\mdseries of}\\
+[0.10cm]
+\textsc{\large\bfseries BACHELOR OF TECHNOLOGY}\\
+[0.15cm]
+\textsc{\large\itshape\mdseries in}\\
+[0.20cm]
+\textsc{\large\bfseries COMPUTER SCIENCE AND ENGINEERING}\\
+[0.10cm]
+\textsc{\large\bfseries APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY}\\
+[0.15cm]
+\textsc{\large\itshape\mdseries under the guidance}\\
+[0.10cm]
+\textsc{\large\itshape\mdseries of}\\
+[0.10cm]
+\textsc{\large\bfseries\upshape Ms. JUDY ANN JOY }\\
+[0.05cm]
+\textsc{\large\bfseries\upshape Department of Computer Science}\\
+[1cm]
+\includegraphics[scale=0.60]{vjcet.png}\\
+[1cm]
+\textsc{\large\bfseries DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING}\\
+[0.05cm]
+\textsc{\large\bfseries VISWAJYOTHI COLLEGE OF ENGINEERING AND}\\
+[0.05cm]
+\textsc{\large\bfseries TECHNOLOGY, VAZHAKULAM}\\
+[0.05cm]
+ \textsc{\large\bfseries MAY 2026}\\
+
+
+ \end{center}
+
+\thispagestyle{empty}
+
+\newpage
+\thispagestyle{empty}
+
+\begin{center}
+
+\textsc{\large\bfseries VISWAJYOTHI COLLEGE OF ENGINEERING AND}\\
+[0.15cm]
+\textsc{\large\bfseries TECHNOLOGY, VAZHAKULAM}\\
+[0.50cm]
+\textsc{\large\bfseries\upshape Department of Computer Science and Engineering}\\
+[1cm]
+\textsc{\large\bfseries\upshape Vision}\\
+[0.50cm]
+\textsc{\large\mdseries\upshape Moulding socially responsible and professionally competent Computer Engineers to adapt}\\
+[0.10cm]
+\textsc{\large\mdseries\upshape to the dynamic technological landscape}\\
+
+\begin{center}
+
+\textsc{\large\bfseries }\\
+[0.50cm]
+\textsc{\large\bfseries\upshape Mission}\\
+[0.50cm]
+\justify
+\begin{enumerate}
+\item\large Foster the principles and practices of computer science to empower life-long
+learning and build careers in software and hardware development.
+\vspace{0.3cm}
+\item\large Impart value education to elevate students to be successful, ethical and
+effective problem-solvers to serve the needs of the industry, government, society
+and the scientific community.
+\vspace{0.3cm}
+\item\large Promote industry interaction to pursue new technologies in Computer Science and
+provide excellent infrastructure to engage faculty and students in scholarly
+research activities.
+
+\end{enumerate}
+
+\end{center}
+
+\begin{center}
+
+\textsc{\normalsize\mdseries\upshape }\\
+[0.50cm]
+\textsc{\large\bfseries\upshape Program Educational Objectives}\\
+\justify
+\textsc{\large\bfseries }\\
+[0.05cm]
+\textbf{\large Our Graduates }\\
+\begin{enumerate}
+\item\large Shall have creative aid critical reasoning skills to solve technical problems
+ethically and responsibly to serve the society.
+\vspace{0.3cm}
+\item\large Shall have competency to collaborate as a team member and team leader to address
+social, technical and engineering challenges.
+\vspace{0.3cm}
+\item\large Shall have ability to contribute to the development of the next generation of information technology either through innovative research or through practice in a corporate setting
+\vspace{0.3cm}
+\item\large Shall have potential to build start-up companies with the foundations, knowledge and experience they acquired from undergraduate education
+
+\end{enumerate}
+
+\textsc{\large\bfseries }\\
+
+\end{center}
+
+\begin{center}
+
+\textsc{\large\bfseries\upshape Program Outcomes}\\
+\textsc{\large\bfseries }\\
+[0.20cm]
+\justify
+\begin{enumerate}
+
+\item \textbf{\large Engineering knowledge}\large:Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems. ~
+\vspace{0.5cm}
+\item \textbf{\large Problem analysis}\large:Identify, formulate, review research literature and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences and engineering sciences ~
+\vspace{0.5cm}
+\item \textbf{\large Design / development of solutions}\large:Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety and the cultural, societal and environmental considerations.~
+\vspace{0.5cm}
+\item \textbf{\large Conduct investigations of complex problems}\large:Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data and synthesis of the information to provide valid conclusions.~
+\vspace{0.5cm}
+\item \textbf{\large Modern tool usage}\large:Create, select and apply appropriate techniques, resources and modern engineering and IT tools including prediction and modelling to complex engineering activities with an understanding of the limitations.~
+\vspace{0.5cm}
+\item \textbf{\large The engineer and society:}\large Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.~
+\vspace{0.5cm}
+\item \textbf{\large Environment and sustainability:}\large Understand the impact of the professional engineering solutions in societal and environmental contexts and demonstrate the knowledge of and need for sustainable development.~
+\vspace{0.5cm}
+\item \textbf{\large Ethics:}\large Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice
+\vspace{0.5cm}
+\item \textbf{\large Individual and team work:}\large Function effectively as an individual and as a member or leader in diverse teams and in multidisciplinary settings ~
+\vspace{0.5cm}
+\item \textbf{\large Communication:}\large Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations and give and receive clear instructions. ~
+\vspace{0.5cm}
+\item \textbf{\large Project management and finance}\large: Demonstrate knowledge and understanding
+of the engineering and management principles and apply these to one's own work,
+as a member and unread in a team, to manage projects and in multidisciplinary
+environments.~
+\vspace{0.5cm}
+\item \textbf{\large Life-long learning}\large :Recognize the need for and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.~
+
+\end{enumerate}
+
+\thispagestyle{empty}
+
+\end{center}
+
+\newpage
+
+\begin{center}
+
+\textsc{\large\bfseries }\\
+[0.50cm]
+\textsc{\large\bfseries\upshape Program Specific Outcomes}\\
+[0.70cm]
+\justify
+\begin{enumerate}
+\item\large Ability to integrate theory and practice to construct software systems of varying complexity
+\vspace{0.1cm}
+\item\large Able to Apply Computer Science skills, tools and mathematical techniques to analyse, design and model complex systems
+\vspace{0.4cm}
+\item\large Ability to design and manage small-scale projects to develop a career in a related industry.
+
+\end{enumerate}
+
+\end{center}
+
+\end{center}
+
+\thispagestyle{empty}
+
+\newpage
+
+\begin{center}
+
+\textsc{\large\bfseries VISWAJYOTHI COLLEGE OF ENGINEERING AND}\\
+[0.15cm]
+\textsc{\large\bfseries TECHNOLOGY, VAZHAKULAM}\\
+[0.50cm]
+\textsc{\large\bfseries DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING}\\
+[1.5cm]
+\includegraphics[scale=0.60]{vjcet.png}\\
+[1.5cm]
+\textsc{\large\bfseries BONAFIDE CERTIFICATE}\\
+[1.5cm]
+\justify \fontsize{12}{24} \selectfont {Certified that the mini project work entitled \textbf {\normalsize{\textquotedblleft$ \:$  MOBILE APPLICATION FREEZE AND ALERT SYSTEM \textquotedblright}}  is a bonafide work done by \textbf {{\normalsize ATHUL JINO(VJC23CS053),DAWN BABY(VJC23CS070) and GEORGE RAJU(VJC23CS092)}} in partial fulfillment of the award of the Degree of \textbf{Bachelor of Technology in Computer Science \& Engineering} from APJ Abdul Kalam Technological University, Thiruvananthapuram, Kerala during the academic year 2025-2026}
+
+\vspace{3cm}
+
+\begin{minipage}{.7\textwidth}
+%\vspace{1cm}
+\begin{flushleft}
+\textbf{Internal Supervisor}
+\end{flushleft}
+\end{minipage}
+%\vspace{1cm}
+\begin{minipage}{0.7\textwidth}
+\begin{flushright}
+\begin{flushleft}
+\textbf{External Supervisor}
+\end{flushleft}
+\end{flushright}
+\end{minipage}
+
+\begin{minipage}{0.7\textwidth}
+%\vspace{1cm}
+\vspace{3cm}
+\begin{flushleft}
+\textbf{Mini Project Coordinator}
+\end{flushleft}
+\end{minipage}
+%\vspace{1cm}
+\begin{minipage}{0.7\textwidth}
+\vspace{3cm}
+\begin{flushright}
+\begin{flushleft}
+\textbf{Head of Department}
+\end{flushleft}
+\end{flushright}
+\end{minipage}
+
+\end{center}
+
+\thispagestyle{empty}
+
+\newpage
+\pagenumbering{roman}
+\setcounter{page}{1}
+\addcontentsline{toc}{chapter}{Acknowledgement}
+\begin{center}
+\textsc{\large\bfseries }\\
+[3cm]
+\textsc{\Large\bfseries ACKNOWLEDGEMENT}\\
+[1.5cm]
+\justify \fontsize{12}{22} \selectfont {First and foremost , I thank \textbf {\normalsize {$ \: $God Almighty }} for His divine grace and blessings in making all these possible . May He continue to lead us in the years . It is my privilege to render my heartfelt thanks to our most beloved Manager \textbf {\normalsize {$ \: $Msg. Dr. PIOUS MALEKANDATHIL }}, our Director  \textbf {\normalsize {$ \: $Rev. Fr. PAUL PARATHAZHAM }} and  our Principal \textbf {\normalsize {$ \: $Dr. K K RAJAN}} for providing  us the opportunity to  do this  mini project during the sixth semester of our  B.Tech degree course . I am deeply thankful to our Head of the Department , \textbf {\normalsize {$ \: $Dr. AMEL AUSTINE}} for his support and encouragement . I would like to express my sincere gratitude and heartfelt thanks to my Mini Project Guide \textbf {\normalsize {$ \: $Ms. JUDY ANN JOY}} , Asst. Professor , Department of Computer Science and Engineering for her motivation , assistance and help for the project . I also express my sincere thanks to the Mini Project Coordinators \textbf {\normalsize {$ \: $Mrs. ELIZABETH ANNS } and {$ \: $Sr. SHARON CMC }} Asst. Professor, Department of Computer Science and Engineering for their guidance and support.I also thank all the staff members of the Computer Science Department for providing their assistance and support. Last, but not the least, I thank all my friends and family for their valuable feedback from time to time as well as their help and encouragement.}
+
+
+\end{center}
+
+\thispagestyle{empty}
+
+\newpage
+\pagenumbering{roman}
+\setcounter{page}{2}
+\addcontentsline{toc}{chapter}{Declaration}
+\begin{center}
+\textsc{\large\bfseries }\\
+[3cm]
+\textsc{\Large\bfseries DECLARATION}\\
+[1.5cm]
+\justify \fontsize{12}{22} \selectfont {I undersigned hereby declare that the mini project report \textbf{\normalsize{$ \: $"MOBILE APPLICATION FREEZE AND ALERT SYSTEM"}}, submitted for partial fulfillment of the requirements for the award of the Degree of Bachelor of Technology of the APJ Abdul Kalam Technological University is a bonafide work done  under the supervision of \textbf{\normalsize{$ \: $Mrs. JUDY ANN JOY}}. This submission represents ideas in our own words and where ideas or words of others have been included, I have adequately and accurately cited and referenced the original sources. I also declare that I have adhered to the ethics of academic honesty and integrity and have not misrepresented or fabricated any data or idea or fact or source in my submission. I understand that any violation of the above will be a cause for disciplinary action by the institute and/or the University and can also evoke penal action from the sources which have thus not been properly cited or formed the basis for the award of any degree, diploma or similar title of any other University.}
+
+\vspace{2cm}
+
+\begin{minipage}{.7\textwidth}
+%\vspace{1cm}
+\begin{flushleft}
+\textbf{Place :}
+\text{Vazhakulam}\\
+\end{flushleft}
+\end{minipage}
+%\vspace{1cm}
+\begin{minipage}{0.7\textwidth}
+\begin{flushright}
+\begin{flushleft}
+
+
+
+\textbf{ATHUL JINO}\\
+\textbf{DAWN BABY}\\
+\textbf{GEORGE RAJU}\\
+\vspace{0.75cm}
+\end{flushleft}
+\end{flushright}
+\end{minipage}
+\end{center}
+
+\thispagestyle{empty}
+
+
+\newpage
+
+\pagenumbering{roman}
+\setcounter{page}{3}
+\addcontentsline{toc}{chapter}{Abstract}
+\begin{center}
+\textsc{\large\bfseries }\\
+[3cm]
+\textsc{\Large\bfseries ABSTRACT}\\
+[1cm]
+\justify \fontsize{12}{24} \selectfont {This paper presents a system for managing student productivity and reducing digital distractions, implemented as the “MOBILE APPLICATION FREEZE AND ALERT SYSTEM ” The application uses scheduling mechanisms to monitor study periods and automatically restrict access to selected applications, ensuring minimal interruptions during focus sessions.The system includes features such as notification blocking, alert sounds at the start and end of schedules, and a centralized dashboard for managing apps, schedules, and settings. It also provides analytical reports on focus time and schedule completion, helping students track and improve their study habits.The implementation demonstrates the effectiveness of the system in enhancing concentration and time management, highlighting the role of mobile-based solutions in supporting productive learning environments.
+}
+
+\justify\fontsize{12}{22} \selectfont {\textbf{Key Words :– } Focus System, Student Productivity,Distraction Management,Study Schedule,Usage Analytics
+}\\
+
+
+\end{center}
+
+\thispagestyle{empty}
+
+
+\newpage
+
+\textsc{\large\bfseries }\\
+[0.5cm]
+\tableofcontents
+\addtocontents{toc}{\protect\thispagestyle{empty}}
+\pagenumbering{gobble}
+
+\thispagestyle{empty}
+
+
+
+\newpage
+\pagenumbering{roman}
+\setcounter{page}{7}
+\addcontentsline{toc}{chapter}{List of figures}
+\listoffigures
+
+% \newpage
+% \textsc{\large\bfseries }\\
+% [1.5cm]
+% \textsc{\Huge\bfseries\upshape List of Abbreviations}
+% \pagenumbering{roman}
+% \setcounter{page}{9}
+% \addcontentsline{toc}{chapter}{List of Abbreviations}
+% \vspace{2cm}\\
+% 	\textsc{\Large\bfseries\justify BMI \mdseries\hspace{2.5cm}\upshape\qquad\qquad Body Mass Index  }\\
+% 	\vspace{0.3cm}
+% 	\textsc{\Large\bfseries\justify PHP \mdseries\hspace{2.3cm}\upshape\qquad\qquad Hypertext Preprocessor}\\
+% 	\vspace{0.3cm}
+% 	\textsc{\Large\bfseries\justify KNN  \mdseries\hspace{2.4cm}\upshape\qquad\qquad K Nearest Neighbor}\\
+% 		\vspace{0.3cm}
+%   \textsc{\Large\bfseries\justify CPU
+%   \mdseries\hspace{2.4cm}\upshape\qquad\qquad  Central Processing Unit  }\\
+% 	\vspace{0.3cm}
+%  	\textsc{\Large\bfseries\justify HTML \mdseries\hspace{1.9cm}\upshape\qquad\qquad Hypertext Markup Language}\\
+%   \vspace{0.3cm}
+% 		\textsc{\Large\bfseries\justify CSS\mdseries\hspace{2.68cm}\upshape\qquad\qquad  Cascading Style Sheet}\\
+%     \vspace{0.3cm}
+% \clearpage
+
+
+\clearpage
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{ MILENA-Palliative Health Care }
+
+\rfoot{Page \thepage}
+\lfoot{\footnotesize{Dept. of Computer Science \& Engineering, VJCET}}
+\newpage
+\pagenumbering{roman}
+\renewcommand{\baselinestretch}{1.50}
+\renewcommand{\headrulewidth}{1pt}
+\renewcommand{\footrulewidth}{1pt}
+
+
+\newpage
+
+\renewcommand{\bibname}{References}
+\pagenumbering{roman}
+\setcounter{page}{10}
+
+\chapter{INTRODUCTION}
+\thispagestyle{fancy}
+\pagenumbering{arabic}
+
+
+\large\justify In the current scenario and considering the trend to the future, there is an urgent need for a proper health care system for the elderly. Immigration of citizens from India provides a large range of job oppurtunities and financial stability. This attracts the youth of the current generation and the coming generation to move away from their homelands and households anticipating a better standard of life. While this promises luxuries and promising oppurtunities, the elders of these youth are left behind in the homelands without a companion during their last stages of life. There are not enough care facilities for them, and the ones that are currently well established are very few in number, making it not easily accessible by all.
+
+This project proposes a solution to this problem in the form of a remote monitoring system for Palliative Health Care. This aims to remotely monitor the individual with the help of a doctor from the system. Implementing the system as 2 mobile applications makes the system very accessible to the patient's caretaker as well as the doctor. The system takes the patient's medical history as preliminary information. The system then takes the daily health parameter data of the patient and processes it using threshold values based on the preliminary information provided by the patient. By processing the data, the system will be able to assess the situation and arrive at the level of risk the patient is at ie, low risk, moderate risk or high risk and provides alerts accordingly to the patient and doctor whenever necessary.
+
+The system has been designed based on interaction with specialized doctors and considering their opinions. A set of 10 diseases have been identified that the elderly are prone to, and threshold values have been identified based on the disease, for every daily health parameter being collected. When a moderate level risky situation is identified the doctor associated to this patient also is alerted, and the doctor can guide the caretaker of the patient to provide adequate care. By providing this daily remote monitoring system, the quality of care recieved by the patient improves considerably and also ensures that a centralized health record of the patient is maintained. 
+
+
+\section{ Problem Definition}
+
+\large\justify  A prevailing trend in many regions is the migration of younger individuals, often in pursuit of better economic opportunities or educational prospects, leaving behind their aging parents or relatives. This demographic phenomenon, coupled with the aging population globally, poses a complicated challenge regarding the provision of adequate healthcare and support for elderly individuals, particularly during their final stages of life.
+
+As younger generations relocate to urban centers or abroad, the traditional familial support systems erode, leaving many elderly individuals without the companionship, care, and support they require in their advanced years. Moreover,it can worsen the accessibility and availability of healthcare services for elderly individuals residing in rural or remote areas, where healthcare infrastructure may be limited or underdeveloped. Consequently, a significant segment of the elderly population finds themselves isolated and underserved, facing barriers to accessing essential medical care, monitoring, and emotional support.
+
+Furthermore, the existing healthcare systems often lack specialized resources and infrastructure tailored to the unique needs of palliative care for the elderly. Palliative care, which emphasizes quality of life and symptom management for individuals with serious illnesses, requires a comprehensive approach that encompasses medical, social, and emotional support. However, the current healthcare landscape falls short in providing holistic palliative care services, especially for elderly individuals living in settings where such resources are scarce or inaccessible.
+
+In light of these challenges, there is a compelling need to develop innovative solutions that address the unmet needs of elderly individuals, particularly in the realm of remote monitoring and palliative healthcare. Such solutions should bring in advancements in technology and healthcare delivery models to bridge the gap in care giving, enhance access to essential services, and improve the overall quality of life for elderly individuals, irrespective of their geographic location or familial support network. By addressing these critical issues, society can uphold the dignity, well-being, and rights of its aging population, ensuring that they receive the care and support they deserve in their twilight years.
+
+
+\section{ Objective}
+
+\large\justify The objective of palliative health care software is to enhance the quality of care and support provided to elderly patients with life-limiting illnesses and their families. The primary goal is Comprehensive Patient Management: Palliative care software aims to provide a centralized platform for managing patient information, including medical history, treatment plans, symptoms, and care preferences.
+
+
+Firstly the system Facilitates communication among multidisciplinary care teams, including doctors and caregivers, Which is crucial. The software should enable seamless collaboration and information sharing to ensure holistic care.
+
+
+Secondly, the system promote symptom Management: Effective management of symptoms such as pain, nausea, and fatigue is essential in palliative care. The software should include tools for assessing and monitoring symptoms, as well as guiding appropriate interventions.
+
+
+The system also promotes data Analysis and Reporting by collecting and analyzing data on patient outcomes, resource utilization, and quality of care, the software can help identify areas for improvement and support evidence-based practice.Compliance and Documentation ensures compliance with regulatory requirements and maintaining accurate documentation is essential in palliative care. The software should streamline documentation processes and support compliance with relevant standards and regulations
+
+
+Overall, the goal of palliative health care software is to improve the quality of life for patients with serious illnesses, support their families, and facilitate the delivery of compassionate and personalized care throughout the continuum of illness.
+
+
+
+
+
+
+
+\section{ Scope}
+The scope of the project on Palliative Healthcare System extends beyond the initial development phase, presenting opportunities for further research, refinement, and integration with complementary technologies. Palliative healthcare software can be deployed across various areas within the healthcare ecosystem to support patients with life-limiting illnesses and their families. 
+
+
+One area of focus for future advancements is in hospital and palliative care facilities to streamline patient management, symptom assessment and management, care coordination, and documentation processes. These facilities often serve as the primary setting for delivering palliative care services, making software tools essential for optimizing care delivery and improving patient outcomes.
+
+
+Another Avenue for expansion is the integration  into hospital systems and healthcare networks to support patients with serious illnesses across different care settings, including inpatient units, outpatient clinics, and emergency departments. By facilitating communication and collaboration among multidisciplinary care teams and providing access to comprehensive patient information, the software helps ensure continuity of care and enhance care coordination. Many patients receiving palliative care prefer to receive treatment and support in their homes or community settings. Palliative healthcare software can be deployed in-home care agencies, palliative care programs, and community health centers to empower patients and caregivers, monitor patient symptoms remotely, facilitate virtual consultations, and coordinate support services.
+
+
+Palliative care software can also be utilized in long-term care facilities such as nursing homes and assisted living facilities to support residents with advanced illnesses who may benefit from palliative care services. The software can assist in pain management, advance care planning, family communication, and quality-of-life assessments for residents nearing the end of life. Specialized palliative care teams, including palliative care consult teams and interdisciplinary palliative care clinics, can leverage software solutions to enhance their clinical workflows, improve communication with referring providers, and optimize the delivery of palliative care services to patients with complex needs.
+
+
+Overall, the deployment of palliative healthcare software across these various settings aims to improve the quality of care provided to patients with life-limiting illnesses, enhance patient and family satisfaction, and optimize healthcare resource utilization.
+
+
+\chapter{EXISTING SYSTEM}
+\thispagestyle{fancy} 
+\large\justify Palliative healthcare websites tailored for older adults serve as invaluable resources in addressing the needs and concerns of seniors and their families. The palliative healthcare system offers specialized sections focusing on palliative care options and services for the elderly, providing a wealth of information on managing chronic illnesses, and pain relief.  With resources specifically tailored to their stage of life, the website plays a crucial role in ensuring that older adults receive the dignity, comfort, and support they deserve in their later years. Some of the existing websites for palliative healthcare are listed below.
+\section{ElderCare Online:}
+
+\large\justify
+
+ElderCare Online is a comprehensive online platform dedicated to addressing the various needs and concerns of older adults and their caregivers. Specifically tailored for seniors, this website serves as a valuable resource hub offering a wide range of information and support related to aging, health, and well-being.ElderCare Online provides a dedicated section focusing on palliative care for older adults. ElderCare Online plays a vital role in empowering older adults to navigate their healthcare journey with dignity, comfort, and peace of mind.
+\subsection{Advantages}
+
+\begin{itemize}
+
+\item Comprehensive Resource Hub: ElderCare Online serve as a centralized platform offering a wide range of information and support services tailored specifically for older adults and their caregivers.
+
+\item Dedicated Palliative Care Section: The website features a dedicated section focusing on palliative care, providing users with valuable resources, articles, and guides to address the unique needs and concerns of seniors facing serious illnesses or end-of-life care.
+
+
+\item Accessible Information: ElderCare Online offers easily accessible information that can help seniors and their families make informed decisions about their healthcare needs, including pain management, symptom relief, and advance care planning.
+
+\end{itemize}
+
+\subsection{Disadvantages}
+
+\begin{itemize}
+
+
+\item Limited Personalization: While ElderCare Online offers a wealth of information and resources, its content may not always be tailored to the specific needs and preferences of individual users, potentially leading to a lack of personalization in the support provided.
+
+
+\item Potential Information Overload: The vast amount of information available on ElderCare Online may be overwhelming for some users, particularly older adults who may be less familiar with navigating online resources or have limited digital literacy skills.
+
+
+\item Lack of Real-Time Support: While the platform provides valuable resources and community support, it may not always offer real-time assistance or access to healthcare professionals, which could be a limitation for seniors in need of immediate guidance or support.
+\end{itemize}
+
+\section{AgingCare.com:}
+\large\justify
+AgingCare.com is an online resource dedicated to supporting caregivers and seniors in managing the complexities of aging and caregiving. It offers a wide range of information, tools, and community support tailored to their needs. With a dedicated section on palliative care, the platform provides articles, guides, and expert advice on pain management, symptom relief, emotional support, and end-of-life care planning. Community support is emphasized through discussion forums and online groups, allowing users to connect with others facing similar challenges.
+\subsection{Advantages}
+
+\begin{itemize}
+
+\item Comprehensive Resource Hub: AgingCare.com offers a wide range of resources, tools, and community support tailored to caregivers and seniors, making it a comprehensive resource hub for navigating the complexities of aging and caregiving.
+\item Dedicated Palliative Care Section: The platform features a dedicated section focusing on palliative care, providing valuable information, articles, guides, and expert advice on pain management, symptom relief, emotional support, and end-of-life care planning for seniors.
+\item Community Support: AgingCare.com emphasizes community support through discussion forums and online groups, allowing users to connect with others facing similar challenges, share experiences, and offer mutual support, which can be invaluable for caregivers and seniors..
+
+
+
+\end{itemize}
+
+\subsection{Disadvantages}
+
+\begin{itemize}
+
+
+\item Overwhelming Amount of Information: The vast amount of information available on AgingCare.com may be overwhelming for some users, potentially making it difficult to navigate and find relevant resources.
+\item Lack of Personalization: The platform may lack personalization in the support provided, which could be a drawback for individuals with specific or unique caregiving needs, as resources may not be tailored to their specific situation.
+\item Privacy and Security Concerns: As with any online platform, users should exercise caution regarding privacy and security when sharing personal information or participating in online discussions on AgingCare.com, as there may be risks associated with sharing sensitive information online.
+\end{itemize}
+
+
+\section{ National Institute on Aging:}
+\large\justify
+The National Institute on Aging (NIA) is a leading research institute in the United States focused on aging and age-related diseases. Part of the National Institutes of Health (NIH), the NIA conducts and supports research to better understand the aging process, promote healthy aging, and address the medical, social, and economic challenges associated with an aging population. The institute funds research on a wide range of topics, including Alzheimer's disease, dementia, longevity, and age-related health conditions. Additionally, the NIA provides resources and information to the public, healthcare professionals, and policymakers to advance knowledge and improve the health and well-being of older adults.
+
+\subsection{Advantages}
+
+\begin{itemize}
+
+\item Leading Research and Expertise: The National Institute on Aging (NIA) is a recognized authority in the field of aging research, providing valuable insights and expertise to address the complex challenges associated with aging and age-related diseases.
+\item Advancing Knowledge and Innovation: Through its research initiatives and funding support, the NIA contributes to the advancement of scientific knowledge and innovation in understanding the aging process, developing treatments, and improving the quality of life for older adults.
+\item Resource and Information Hub: The NIA serves as a valuable resource hub, offering information, educational materials, and resources to the public, healthcare professionals, and policymakers to promote healthy aging, disease prevention, and effective caregiving.
+
+\subsection{Disadvantages}
+
+\begin{itemize}
+
+
+\item Limited Funding and Resources: Despite its critical mission, the NIA may face constraints in funding and resources, which could impact the scope and scale of its research activities and initiatives, potentially limiting its ability to address all aspects of aging comprehensively.
+
+\item Focus on Specific Areas: The NIA's research priorities and funding allocations may prioritize specific areas within aging research, potentially overlooking emerging issues or neglecting certain aspects of aging that are equally important but receive less attention, leading to gaps in knowledge and resources.
+
+
+
+\end{itemize}
+
+
+\end{itemize}
+
+
+\chapter{ REQUIREMENT ANALYSIS}
+\thispagestyle{fancy}
+\section{Product Perspective}
+The product perspective for palliative health care revolves around its transformative role in revolutionizing elderly health care through advanced technologies and innovative methodologies. In light of the challenges posed by the lack of systematic monitoring, limitations in established care centers for elders, and the scarcity of facilities for remote monitoring from home, the system emerges as a pivotal solution to ensure adequate care and support for elderly patients. By providing a mobile application as a centralized platform for healthcare management, the system addresses these challenges by facilitating seamless registration for both patients and doctors. Patients can input comprehensive medical history and preferences, enabling personalized care plans and effective communication with healthcare providers. The system's ability to monitor daily activities allows for proactive health monitoring, with alerts categorized based on criticality levels to ensure timely interventions. Moreover, doctors have access to patient information and can provide remote guidance and facilitating timely interventions. Overall, the proposed system aims to elevate the quality of care, enhance communication between patients and healthcare providers, and provide timely interventions when needed, thereby enhancing the overall well-being of elderly patients.
+
+\section{Product Functions}
+This product’s main purpose is to obtain basic information from users on a regular period and analyze the data entered. The analyzed data is then used to check on the condition of the user and provide necessary help.In case of emergency immediate health support is provided based on the level of emergency state.
+\subsection{Patient Application Functions:}
+
+\subsubsection{Input collected from patients:}
+\item Patient Login/Registration
+\item Collect Personal information such as Age, Gender, Address etc.
+\item Collect Medical History
+\item Collect Medication list and Daily activities 
+\item Select preferred doctor
+
+\subsubsection{Output Provided to patients: }
+\item Health Status 
+\item Alerts on critical health status 
+\item Alerts to doctor on moderate level or significant level of risk
+
+\subsection{Doctor Application Functions: }
+
+\subsubsection{Input collected from Doctor}
+\item Login Credentials
+\item Registration Number
+\item Specialization 
+\item Contact Information
+
+\subsubsection{Output Provided to Doctors: }
+\item Information on Registered Patients allocated to them. 
+\item Notifications in case of emergency situations. 
+\item Provision of space to suggest remedies in general 
+
+
+\section{User Classes and Characteristics}
+\begin{center}
+   \includegraphics[scale=0.6]{USECASE-Page-1.jpg}
+  \captionof{figure}{ Use case diagram }
+    \label{fig:Usecase}
+\end{center}
+
+\begin{itemize}
+    \item Doctor  
+    \begin{itemize}
+        \item  Doctors have access to information about their patients.
+         \item They receive alerts in case of emergencies
+          \item They can send suggestions to patients after analyzing the details
+    \end{itemize}
+    \item Patient
+    \begin{itemize}
+        \item  Update their medical history
+        \item  Feed daily information
+        \item Receive alerts from system about criticality
+        \item  Receive suggestions from doctor
+
+    \end{itemize}
+\end{itemize}
+
+
+\section{Hardware and Software Requirements}
+
+\subsection{Hardware Requirements}
+\large\justify For the hardware interfaces, the system necessitates an internet connection to facilitate the application's connectivity to the web. Additionally, users must have access to a mobile phone or tablet running on the Android operating system to utilize the application effectively.  
+
+\subsection{Software Requirements}
+\large\justify The software requirements for implementing the front end and back end  includes Flutter, while Firebase Authentication and Firestore database management will be integral components of the system. Firebase Authentication will ensure secure user authentication through email and password. Meanwhile, Firestore database will facilitate seamless data storage and management, allowing for real-time synchronization and efficient retrieval of patient records and doctor information. Operating primarily on the Android platform, the system will utilize Dart as the primary programming language, ensuring robust functionality and cross-platform compatibility. This comprehensive software stack will enable the development of a secure, reliable, and user-friendly palliative health care application, empowering patients and healthcare providers with efficient communication and personalized care. 
+
+\subsection{Visual Studio Code}
+\large\justify Visual Studio Code (VS Code) stands out as a versatile and user-friendly code editor, meticulously crafted by Microsoft to cater to the diverse needs of developers across the globe. With its sleek and intuitive interface, VS Code provides a seamless coding experience, empowering developers to focus on their craft without unnecessary distractions. Its extensive ecosystem of extensions amplifies its capabilities, allowing users to tailor the editor to their specific workflows and preferences. Whether you're working on a small script or a large-scale project, VS Code's robust features, including built-in Git integration, IntelliSense, debugging support, and task automation, streamline the development process and boost productivity.
+
+\chapter{SYSTEM DESIGN}
+
+\section{Context Viewpoint Design}
+
+\large\justify There are two kinds of users in our system. The system supplies six services to each
+user namely sign up,login,logout for both patient and doctor. In addition to this the system provides the services such as to feed daily information,receive alerts and suggestions and send and reply to messages for the patient. For the doctor, it provides services such as receiving
+alerts about patients,view patient details and send suggestions to patients.
+
+More detailed information about use cases can be found in the system requirement
+specification document.
+
+\textbf{Sign Up}
+
+\large\justify  Users need to be signed up in order to benefit from the website. They need to specify
+their unique username and password. They are required to enter their corresponding
+personal information.
+\begin{center}
+   \includegraphics[scale=0.4]{usecase_2.1.jpg}
+   \includegraphics[scale=0.55]{usecase_2.2.jpg}
+  \captionof{figure}{  Visualization of Sign Up Use Case Diagram for doctor and patient
+ }
+    \label{fig:Usecase}
+\end{center}
+\textbf{Login}
+
+\large\justify  Users may log in to the system by entering their unique username and password in the
+main page.
+
+\begin{center}
+   \includegraphics[scale=0.4]{usecase_3.1.jpg}
+   \includegraphics[scale=0.41]{usecase_3.2.jpg}
+  \captionof{figure}{ Visualization of Login Use Case Diagram for Patient and Doctor
+ }
+    \label{fig:Usecase}
+\end{center}
+\textbf{Log Out}
+
+\large\justify  Users who have been logged in may logout by clicking the logout button.
+\begin{center}
+   \includegraphics[scale=0.55]{usecase_4.1.jpg}
+   \includegraphics[scale=0.4]{usecase_4.2.jpg}
+  \captionof{figure}{  Visualization of Log Out Use Case Diagram for Patient and Doctor}
+    \label{fig:Usecase}
+\end{center}
+\textbf{Feed daily information}
+
+\large\justify  Patients may feed inputs such as food, medicine intake and symptom information as
+input into the system DB daily.
+\begin{center}
+   \includegraphics[scale=0.5]{usecase_5.jpg}
+  \captionof{figure}{ Visualization of feed daily information Use Case Diagram }
+    \label{fig:Usecase}
+\end{center}
+\textbf{Receive alerts and suggestions}
+
+\large\justify  The patient can receive alerts and suggestions from the system and doctor.
+\begin{center}
+   \includegraphics[scale=0.5]{usecase_6.jpg}
+  \captionof{figure}{Visualization of Receive Alerts And Suggestions Use Case Diagram }
+    \label{fig:Usecase}
+\end{center}
+\textbf{Send and reply to messages}
+
+\large\justify  Patients can hold conversations with the doctor through the system.
+\begin{center}
+   \includegraphics[scale=0.5]{usecase_7.jpg}
+  \captionof{figure}{ Visualization of Send and Reply to Messages Use Case Diagram }
+    \label{fig:Usecase}
+\end{center}
+\textbf{Receive alerts about patient}
+
+\large\justify  Doctors can receive alerts in case of emergencies from their patients via the
+application.
+\begin{center}
+   \includegraphics[scale=0.5]{usecase_8.jpg}
+  \captionof{figure}{  Visualization of Receive Alerts About Patient Use Case Diagram}
+    \label{fig:Usecase}
+\end{center}
+\textbf{View patient details}
+
+\large\justify  Doctors can access details about their patients stored in the system DB. This information
+includes the medical history and daily- feed of the patient.
+\begin{center}
+   \includegraphics[scale=0.5]{usecase_9.jpg}
+  \captionof{figure}{ Visualization of View Patient Details Use Case Diagram }
+    \label{fig:Usecase}
+\end{center}
+\textbf{Send suggestion to patients}
+
+\large\justify  Doctors can send suggestions to patients after analyzing details about the patient.
+\begin{center}
+   \includegraphics[scale=0.5]{usecase_10.jpg}
+  \captionof{figure}{ Visualization of Reply to Message Use Case Diagram }
+    \label{fig:Usecase}
+\end{center}
+
+\section{Information Viewpoint Design}
+\begin{center}
+   \includegraphics[scale=0.56]{er-diagram.jpg}
+  \captionof{figure}{ Visualization of ER Diagram }
+    \label{fig:Usecase}
+\end{center}
+\textbf{Design Entities}
+
+\begin{itemize}
+    \item Patient
+    \item Doctor
+    \item Daily activities
+    \item Medicine
+\end{itemize}
+\textbf{Design Attributes}
+\begin{table}[!ht]
+\centering
+    
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Table Name} & \textbf{Description} \\ \hline
+Patient             & Holds the information of the patient         \\ \hline
+Doctor              & Holds the information of the doctor          \\ \hline
+Daily activities    & Holds the information about the daily activities of the patient\\ \hline
+Medicine          &Holds the medicine intake information of the patient \\ \hline
+
+\end{tabular}
+\caption{Design Attributes}
+\end{table}
+\section{Interface Viewpoint Design} 
+\textbf{System Interface}
+\large\justify This viewpoint gives information about the correct usage of services provided by a
+design object. The design contains two main components in terms of User and Server. The
+server is connected with User Management Components. As a result of this connection, the
+project arises as a structure of the system.
+
+\begin{center}
+ \includegraphics[scale=1.4]{comp1.png}
+  \captionof{figure}{ Visualization of f System Component Diagram }
+    \label{fig:Usecase}
+\end{center}
+
+\textbf{User Component}
+\large\justify User Component aims to visualize events from the system and react the user
+event to the system via Server. User Component has two inside components in terms of
+User Management and User Interface Component.
+User Management Component is connected with Server Management
+Component to handle events in the system.
+
+
+\begin{center}
+ \includegraphics[scale=1.2]{comp2.png}
+  \captionof{figure}{ Visualization of f User Component Diagram }
+    \label{fig:Usecase}
+\end{center}
+
+\textbf{Server Component}
+\large\justify Server Component aims to handle control of data flow over the system as
+managing the server side. Server Component has two components in terms of Server
+Management and Database Component.
+Server Management Component aims to handle event listening responding with
+User Management Component.
+DB Component is responsible for holding the patient and doctor information in
+database.
+
+
+\begin{center}
+ \includegraphics[scale=1.2]{comp3.png}
+  \captionof{figure}{ Visualization of  Server Component Diagram }
+    \label{fig:Usecase}
+\end{center}
+
+\section{Interaction Viewpoint Design}
+
+\subsection{Sign Up}
+
+\begin{center}
+ \includegraphics[scale=1]{interact_1.jpg}
+  \captionof{figure}{ Visualization of f Sign Up of patient Sequence Diagram }
+    \label{fig:Usecase}
+\end{center}
+\textbf {\normalsize{$\:$Patient Sign Up}}
+
+\large\justify The patient has to provide Registration details (personal and medical history) to the
+interface,which will be processed by the system. The system will verify the user details
+using email verification.Upon successful verification,the details will be written into the
+database.
+
+\begin{center}
+   \includegraphics[scale=1]{interact_2.jpg}
+  \captionof{figure}{ Visualization of Sign Up of doctor Sequence Diagram }
+    \label{fig:Usecase}
+\end{center}
+\textbf {\normalsize{$\:$Doctor Sign Up}}
+
+\large\justify The Doctor has to provide Registration details (personal and qualification details) to the
+interface.The system will verify the user details using email verification.Upon successful
+verification the details will be written into the database.After sign up process, user can sign in to
+the system by entering his or her account information.
+
+
+\subsection{Login}
+
+\begin{center}
+ \includegraphics[scale=1]{interact_3.jpg}
+  \captionof{figure}{ Visualization of Login of patient Sequence Diagram }
+    \label{fig:Usecase}
+\end{center}
+\textbf {\normalsize{$\:$Patient Login}}
+
+\large\justify For the Patient to Log into the application. He/She has to provide the Log in details into
+the UI. This will be verified by the server and compared with the database. Upon
+successful verification the user will be taken to the main page. If the verification was
+unsuccessful an error message will be displayed.
+
+
+\begin{center}
+   \includegraphics[scale=1]{interact_4.jpg}
+  \captionof{figure}{ Visualization of Login of doctor Sequence Diagram }
+    \label{fig:Usecase}
+\end{center}
+\textbf {\normalsize{$\:$Doctor Login}}
+
+\large\justify For the Doctor to sign into the application. He/She has to provide the sign in details into the
+UI. This will be verified by the server compared with the database. Upon successful
+verification the user will be taken to the main page. If the verification was unsuccessful an
+error message will be displayed.
+
+
+
+\subsection{Sign Out}
+
+\begin{center}
+ \includegraphics[scale=1]{interact_5.jpg}
+  \captionof{figure}{ Visualization of Sign Out of patient Sequence Diagram }
+    \label{fig:Usecase}
+\end{center}
+\textbf {\normalsize{$\:$Patient Sign Out}}
+
+\large\justify When the patient is done using the application or he/she wants to switch into Another user he can
+log out from the application using the log out option. This will result in the server saving all the unsaved
+data into the database.
+
+\begin{center}
+   \includegraphics[scale=1]{interact_6.jpg}
+  \captionof{figure}{ Visualization of Sign Out of doctor Sequence Diagram }
+    \label{fig:Usecase}
+\end{center}
+\textbf {\normalsize{$\:$Doctor Sign Out}}
+
+\large\justify When the doctor is done using the application or he/she wants to switch into Another user
+he can log out from the application using the log out option. This will result in the server
+saving all the unsaved data into the database.
+
+
+\subsection{Patient-Feed daily activities}
+
+\begin{center}
+ \includegraphics[scale=1]{interact_7.jpg}
+  \captionof{figure}{ Visualization of feeding daily activities of patient sequence Diagram }
+    \label{fig:Usecase}
+\end{center}
+
+\large\justify After login the patient is supposed to Feed daily activity information into the system
+everyday. This information will be stored into the database. This will be used to detect
+criticalities based on an algorithm.
+
+\subsection{Patient-Modify or delete daily activities}
+
+\begin{center}
+ \includegraphics[scale=1]{interact_8.jpg}
+  \captionof{figure}{ Visualization of Modify or delete daily activities of patient sequence Diagram }
+    \label{fig:Usecase}
+\end{center}
+
+\large\justify After the patient is done entering the daily Activity information, If they wish to delete or
+modify any Information, They can do so by requesting the system to delete or modify the
+information. The system will then modify the information In the database.
+
+\subsection{Patient-View alert about critical situation}
+
+\begin{center}
+ \includegraphics[scale=1]{interact_9.jpg}
+  \captionof{figure}{ Visualization of patient critical condition alerting mechanism sequence diagram }
+    \label{fig:Usecase}
+\end{center}
+
+\large\justify When the system detects a critical situation and alert will be sent to the Patient. The
+Patient can further fetch details about the alert from the database using the user interface.
+Details about the alert will be displayed to the patient on the user interface.
+
+\subsection{Patient-accept or reject alert }
+
+\begin{center}
+ \includegraphics[scale=1]{interact_10.jpg}
+  \captionof{figure}{ Visualization of patient accept or reject alert Sequence Diagram }
+    \label{fig:Usecase}
+\end{center}
+
+\large\justify Upon receiving a criticality alert , the patient can choose to accept or reject the alert.
+The accept or reject status will be updated to the server.
+
+\subsection{Patient-alert to feed daily activities }
+
+\begin{center}
+ \includegraphics[scale=1]{interact_11.jpg}
+  \captionof{figure}{ Visualization of f alert to patient to feed daily activities sequence Diagram }
+    \label{fig:Usecase}
+\end{center}
+
+\large\justify When on a particular day the patient doesn't feed the daily activity information, The system sends
+an alert to feed the Data. This alert can be either accepted or rejected by the patient
+
+\subsection{Doctor-view alert about patient}
+
+\begin{center}
+ \includegraphics[scale=1]{interact_12.jpg}
+  \captionof{figure}{Visualization of doctor’s view on alert to critical condition of patient Sequence Diagram
+ }
+    \label{fig:Usecase}
+\end{center}
+
+\large\justify When the system detects a critical situation about a patient, It sends an alert to the
+concerning doctor of the patient. The doctor can then fetch information about the
+patient from the database
+
+\subsection{Doctor-provide suggestions to patient}
+
+\begin{center}
+ \includegraphics[scale=1]{interact_13.jpg}
+  \captionof{figure}{Visualization of doctors providing suggestions to patient Sequence Diagram
+ }
+    \label{fig:Usecase}
+\end{center}
+
+\large\justify When the doctor receives an alert about a patient, he or she Will be able to view the
+patient information and send suggestions to the patient about the treatment procedure.
+This suggestion can be viewed along with the criticality alert by the patient.
+
+\chapter{PROJECT WORK PLANNING}
+
+\section{Gantt Chart}
+\begin{figure}[!h]
+\begin{center}
+    \includegraphics[scale=0.50]{WhatsApp Image 2024-05-07 at 20.36.42.jpg}
+\end{center}
+\end{figure}
+
+\chapter{IMPLEMENTATION AND TESTING}
+
+\section{Implementation}
+\par The remote monitoring system for Palliative Health Care is implemented through two mobile applications: one for the patient or their caretaker, and the other for the doctor. The patient's medical history is initially collected as preliminary information. Daily health parameters are then monitored and processed using threshold values based on the patient's medical history. The system assesses the data to determine the patient's risk level, categorized as low, moderate, or high risk. Alerts are generated accordingly for both the patient/caretaker and the associated doctor when necessary. The application facilitates communication among multidisciplinary care teams, promotes symptom management, conducts data analysis and reporting, and ensures compliance and documentation. It aims to improve the quality of care by enabling seamless collaboration, monitoring symptoms effectively, identifying areas for improvement through data analysis, and maintaining accurate documentation.
+
+ The development environment I chose is Flutter using Firebase Firestore as the database. I connected the two applications with a common database. The database can be accessed from both the applications. The patient upon installing the application, will have to register by specifying their personal details, health information, medicine intake information and emergency contact details. Personal details include : Name, age, gender, address,email id and phone number. Health Information include : Existing Health conditions, Previous Surgeries, Height, Weight and their currently consulting doctor. Medicine Information include: Medicine name, Medicine dosage and Time of intake. The patient can add upto 5 medicines currently. Emergency information includes: 2 emergency contacts, Preferred nearby health centre, and to select a doctor from our system who will guide them through risky situations. In the doctor side application the doctor will have to give personal and qualification details: Name, Age, Gender, Address, email id, phone number, Registration number, years of experience, year of registration etc.
+
+ During daily usage, the patient can feed their daily health parameters. The parameters being collected are : Blood pressure, Sugar level, Temperature, Oxygen saturation level, Activity level, Sleep cycle, Food intake, Urine output and Motion output. These parameters are assessed based on the patient's health conditions, using threshold values. If any parameter when compared to the threshold value is found to be in risky range, then a counter variable is incremented. At the end of processing all the parameters, the counter variable is checked. If the counter variable has value less than 3, then the patient is informed that the situation is of low risk. If the counter variable is between 3 and 5, a moderate level risk situation is detected. The patient is alerted about this, and is asked to wait for the doctor's response for guidance. The doctor is given the alert too, and is asked to provide a response accordingly. If the counter variable has a value greater than 5, a high risk situation is identified and the patient is alerted for the same, asking them to move to a medical centre immediately.
+
+  The alerts are stored into the database document with the following fields: Alert nature (low/medium/high),alert message (containing the risky parameters),time of alert and existing health conditions.When the doctor receives an alert the above mentioned details can be viewed, along with the patient's name, age, gender and other preliminary details. The response from the doctor is stored into the corresponding alert document itself. The response from the doctor is then fetched from the database to display on the user interface of the patient side application. 
+
+\subsection{Algorithms Used}
+
+\subsubsection{Algorithm to Find Alert at User Side:}
+\begin{enumerate}
+  \item  Start
+  \item  Fetch Existing Health Condition of the patient.
+  \item  Call the method which will generate alert according to the Existing health conditions
+  \item  If Health Condition not found in system, do
+  \begin{itemize}
+      \item  Set alert-nature = Not in DB
+      \item  Set alert-message accordingly
+      \item  Set alert-data as all the parameter values of daily data
+      \item  Store alert-nature, alert-message, alert-data ,timestamp and patient id in doctor DB sub-collection Alerts
+  \end{itemize}
+  \item Stop
+\end{enumerate}
+
+\subsubsection{Algorithm to Generate Alert at User Side:}
+\begin{enumerate}
+    \item  Initialize alert-message with existing health condition and count=0
+    \item  Compare each parameter of the daily data with its threshold value. If found in risky 
+range do
+    \begin{itemize}
+        \item Add risk details to alert-message
+        \item  Increment count
+    \end{itemize}
+    \item  If count < 2 do
+    \begin{itemize}
+        \item  Set alert-nature = low
+    \end{itemize}
+    \item  Else if count>2 and count <=5 do
+    \begin{itemize}
+        \item  Set alert-nature = moderate 
+        \item  Store alert-nature, alert-message ,timestamp and patient id in doctor DB 
+sub-collection Alerts
+    \end{itemize}
+    \item  Else if count > 5 do
+    \begin{itemize}
+        \item  Set alert-nature = High
+    \end{itemize}
+    \item  Store alert-nature, art-message and timestamp in patient DB sub-collection 
+Alerts.
+\end{enumerate}
+
+\subsubsection{Algorithm to Process Significant Symptoms in user side:}
+\begin{enumerate}
+    \item  Set alert-nature = Significant Symptom
+    \item  Set alert-message as the symptom received
+    \item  Store alert-message in patient DB sub-collection significant Symptoms
+    \item  Store alert-nature, alert-message ,timestamp and patient id in doctor DB sub-collection Alerts
+\end{enumerate}
+
+\subsubsection{Algorithm to Reply to Alerts from Doctor side:}
+\begin{enumerate}
+    \item  Fetch Alert details from DB
+    \item  Display alert details on UI
+    \item  Read the reply from doctor into message
+    \item  Store message into the existing document in doctor DB sub-collection Alerts
+\end{enumerate}
+\subsubsection{Algorithm to See Doctor's Reply in Patient side:}
+\begin{enumerate}
+    \item Fetch Reply from doctor DB sub-collection Alerts
+    \item Display Alert on UI
+\end{enumerate}
+
+\subsection{Database Structures}
+
+\par Firebase Firestore uses collections to store data. In every collection there are documents corresponding to each entry with a unique document id. A document contains fields in which data can be stored as key value pairs. Furthermore, a document can have collections within them called sub-collections.Each sub-collection can have documents within them and so on.
+\par I have used two main collections, one for the Doctor side and one for the Patient side. Doctor side collection has the name Dr.signup and patient side collection has the name Signupdata.Each document in Dr.signup corresponds to a particular doctor. The document will contain fields having their personal and professional information, and also a sub-collection Alerts for storing the alerts received from patients.
+\par The patient side collection Signupdata will have documents corresponding to every patient. The document will contain personal information as fields. The health information, medicine information, Emergency contact information, Daily data,significant symptoms and Alerts will be stored as documents in sub collections:
+
+\begin{itemize}
+    \item Alerts
+    \item Daily Data
+    \item Emergency Information
+    \item Health Information
+    \item Medicine Information
+    \item Significant Symptoms
+\end{itemize}
+
+\newpage
+\subsubsection{Database Screenshots}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=15cm]{dr db/Screenshot (168).png}
+    \caption{Collection-Doctor }
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=15cm]{dr db/Screenshot (169).png}
+    \caption{Documents} 
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=15cm]{dr db/Screenshot (170).png}
+    \caption{Alert Sub-collection}
+\end{figure}
+
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=15cm]{dr db/Screenshot (171).png}
+    \caption{Alert Document}
+\end{figure}
+
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=15cm,height = 15cm]{patient db/pat collection.jpg}
+    \caption{Collection-Patient}
+    
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=15cm , height = 20cm]{patient db/alert.jpg}
+    \caption{Alerts}
+ \end{figure}
+ \begin{figure}[htp]
+     \centering
+     \includegraphics[width=15cm, height = 20cm]{patient db/emer.jpg}
+     \caption{Emergency Information}
+ \end{figure}
+ \begin{figure}[htp]
+     \centering
+     \includegraphics[width=15cm, height = 20cm]{patient db/health.jpg}
+     \caption{Health Information}
+ \end{figure}
+ \begin{figure}[htp]
+     \centering
+     \includegraphics[width=15cm, height = 20cm]{patient db/health.jpg}
+     \caption{Daily Data}
+      \end{figure}
+\begin{figure}[htp]
+          \centering
+          \includegraphics[width=15cm, height = 20cm]{patient db/med.jpg}
+          \caption{Medicine Information}
+ \end{figure}
+\begin{figure}[htp]
+                    \centering
+                    \includegraphics[width=15cm, height = 20cm]{patient db/significa.jpg}
+                    \caption{Significant Symptoms}                
+ \end{figure}
+
+
+\newpage
+\section{Testing}
+\subsection{Test Cases for Algorithm to Find Alert at User Side:}
+\begin{enumerate}
+    \item Low Risk Alert:
+    \begin{itemize}
+        \item Input: Patient's existing health condition is within normal range.
+        \item Expected Output: No alert generated.
+    \end{itemize}
+    \item Moderate Risk Alert:
+    \begin{itemize}
+        \item Input: Some parameters of the daily data are slightly above their threshold values.
+        \item Expected Output: Moderate risk alert generated.
+    \end{itemize}
+    \item High Risk Alert:
+    \begin{itemize}
+        \item Input: Multiple parameters of the daily data are significantly above their threshold values.
+        \item Expected Output: High risk alert generated.
+    \end{itemize}
+    \item Health Condition Not Found:
+    \begin{itemize}
+        \item Input: The health condition of the patient is not found in the system.
+        \item Expected Output: Alert with "Not in DB" nature and appropriate message generated.
+    \end{itemize}
+\end{enumerate}
+
+\subsection{Test Cases for Algorithm to Reply to Alerts from Doctor Side:}
+\begin{enumerate}
+    \item Doctor Replies to Moderate Risk Alert:
+    \begin{itemize}
+        \item Input: Doctor replies to a moderate risk alert.
+        \item Expected Output: Reply message stored in the existing document in the doctor's database.
+    \end{itemize}
+\end{enumerate}
+\subsection{Test Cases for Algorithm to See Doctor's Reply in Patient Side:}
+\begin{enumerate}
+    \item Patient Views Doctor's Reply:
+    \begin{itemize}
+        \item Input: Patient views doctor's reply to their alert.
+        \item Expected Output: Doctor's reply displayed on the UI.
+    \end{itemize}
+\end{enumerate}
+
+
+\newpage
+
+\section{Screen shots}
+\subsection{Screen shots: Doctor Side}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width = 4cm]{patient screenshots/splahscreen.jpg}
+  \caption{Splash Screen}   
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width = 4cm]{patient screenshots/get in.jpg}
+    \caption{Lets Get You In}   
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{patient screenshots/signup.jpg}
+    \caption{Sign-up }
+    
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width = 4cm]{patient screenshots/login.jpg}
+    \caption{Log-In}    
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width = 4cm]{patient screenshots/alert.jpg}  
+    \caption{Alerts}
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width = 4cm]{patient profile.jpg}
+    \caption{View Patient Profile}
+
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{doctorpro.jpg}
+    \caption{Doctor Profile}
+    
+\end{figure}
+
+\newpage
+\subsection{Screen shots: Patient Side}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{user_side_screenshots/get you started.png}
+    \caption{Splash Screen}
+    \label{fig}
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{user_side_screenshots/Signup page 1.png}
+    \caption{Registration Page 1}
+    \label{fig}
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{user_side_screenshots/Signup page 2.png}
+    \caption{Registration Page 2}
+    \label{fig}
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{user_side_screenshots/Signup page 3.png}
+    \caption{Registration Page 3}
+    \label{fig}
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{user_side_screenshots/login page.png}
+    \caption{Login Page}
+    \label{fig}
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{user_side_screenshots/home page.png}
+    \caption{Home Page}
+    \label{fig}
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{user_side_screenshots/daily data 1.png}
+    \caption{Daily Data Page1}
+    \label{fig}
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{user_side_screenshots/daily data 2.png}
+    \caption{Daily Data Page2}
+    \label{fig}
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{user_side_screenshots/profile page.png}
+    \caption{User Profile}
+    \label{fig}
+\end{figure}
+\begin{figure}[htp]
+    \centering
+    \includegraphics[width=4cm]{user_side_screenshots/Alert message from System.png}
+    \caption{Alert Messages}
+    \label{fig}
+\end{figure}
+
+\chapter{CONCLUSION AND FUTURE SCOPE}
+
+\section{Conclusion}
+
+\large\justify In conclusion, our palliative health care system, with separate apps for doctors and patients, signifies a significant advancement in patient care and communication facilitation. Leveraging modern technology, we've crafted a comprehensive solution addressing both patients' and doctors' unique needs in palliative care. Through the patient app, individuals easily register health details, preferred doctors, and healthcare centers, ensuring personalized care access. Additionally, patients can analyze daily activities, triggering alerts of varying urgency based on detected severity, empowering them in decision-making and timely interventions. Conversely, the doctor app enables healthcare providers to register specialization, experience, and contact information, facilitating patient-doctor connections. Doctors promptly receive alerts on patient conditions, enabling swift review and recommendations. This seamless communication enhances care quality and timeliness, ultimately improving patient outcomes. Overall, our system optimizes patient-doctor interactions, fostering collaboration and transparency throughout the healthcare journey. Tailored to specific needs, the separate apps ensure user-friendly experiences.
+
+\section{Future Scope}
+
+Our application can be further developed using machine learning and artificial intelligence to detect the critical situations. This will improve the accuracy of the system. Further more, the patient parameter measurement can be done using hardware set provided from the application itself using Internet of things.The system can be redesigned to support analysis based on many more health conditions in addition to the existing 10 health conditions. According to the technological advancements taking place in the field of medicine, changes can be made to improve the functionality of the system. With its potential to revolutionize palliative care delivery, our system promises improved outcomes and maintains the dignity and well-being of those requiring palliative support.
+\newpage
+
+\addcontentsline{toc}{chapter}{References}
+
+\begin{thebibliography}{13}
+
+
+\sloppy
+\item{https://getpalliativecare.org/
+https://www.researchgate.net/publication/
+ }
+\sloppy
+\item{https://www.palliativecare.in/}
+\sloppy
+\item{https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6179926/}
+\sloppy
+\item{https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10696344/}
+\sloppy
+\item{https://www.capc.org/ }
+\sloppy
+\item{https://bard.google.com/?hl=en-IN}
+\sloppy
+\item{https://chat.openai.com/}
+\sloppy
+\item{https://www.sciencedirect.com/science/article/abs/pii/S0885392421004267}
+\sloppy
+\item{ https://bmcpalliatcare.biomedcentral.com/articles/10.1186/1472-684X-9-8 }
+\end{thebibliography}
+
+\newpage
+\begin{appendices}
+\chapter{Implementation code fore core portion}
+\section{Alert Generation}
+\begin{verbatim}
+
+import 'package:milena_user/alertsmanagement/alert_model.dart';
+import 'package:milena_user/userdatacollect/dailydatamodel.dart';
+import 'package:milena_user/userdatacollect/services/databaseservice.dart';
+
+class Alerts {
+  //to read from DB
+  int? bp_sys;
+  int? bp_dias;
+  int? sugar;
+  int? o2sat;
+  double? temp;
+  String? activity;
+  String? sleepcycle;
+  String? foodintake;
+  String? waterintake;
+  String? motion;
+  String? urine;
+  String? id;
+
+  Alerts(DailyDataModel dataModel, String? id) {
+    bp_sys = dataModel.bp_sys;
+    bp_dias = dataModel.bp_dias;
+    sugar = dataModel.sugar;
+    o2sat = dataModel.o2sat;
+    temp = dataModel.temp as double;
+    activity = dataModel.activity;
+    sleepcycle = dataModel.sleepcycle;
+    foodintake = dataModel.foodintake; 
+    waterintake =
+        dataModel.waterintake;
+    motion = dataModel.motion; 
+    urine = dataModel.urine;
+    id = id; 
+  }
+
+
+  Future<void> findAlert(String? healthcond) async {
+    switch (healthcond) {
+      case 'Hypertension' || 'High BP':
+        findAlert_HyperTension();
+      case 'Diabetes' || 'Sugar':
+        findAlert_diabetes();
+      case 'Alzheimers':
+        findAlert_alzheimers();
+      case 'Renal' || 'kidney':
+        findAlert_kidneyFailure();
+      case 'Cholestrol':
+        findAlert_cholesterol();
+      case 'Arthritis':
+        findAlert_arithritis();
+      case 'Heart Problems' || 'Cardiac Issues':
+        findAlert_heartdisease();
+      case 'Depression':
+        findAlert_depression();
+      case 'Pulmonary Disease' || 'Lung Diseases':
+        findAlert_pulmonarydisease();
+      case 'no' || 'nil' || null:
+        findAlert_noHealthConditions();
+        break;
+      default:
+        print('Moderate Alert to Doctor');
+    }
+  }
+
+  Future<void> findAlert_noHealthConditions() async {
+    String? alert_message = '';
+    int count = 0;
+ 
+    if (bp_dias! < 65 && bp_sys! < 120 || bp_dias! < 65 && bp_sys! > 100) {
+      print("Low Risk Alert: BP is LOW");
+      alert_message += 'BP Low : $bp_sys/$bp_dias ,';
+      count = count + 1;
+    } else if (bp_dias! > 90 && bp_sys! > 140) {
+      print("Low Risk Alert: BP is HIGH");
+      alert_message += 'BP High : $bp_sys/$bp_dias ,';
+      count = count + 1;
+    }
+    if (sugar! < 70) {
+      print("Low sugar level");
+      alert_message += 'Sugar Level Low : $sugar ,';
+      count = count + 1;
+    } else if (sugar! > 200) {
+      print("High sugar level");
+      alert_message += 'Sugar Level High : $sugar ,';
+      count = count + 1;
+    }
+    if (o2sat! < 95) {
+      print("Low oxygen level");
+      alert_message += 'O2 sats Low : $o2sat ,';
+      count = count + 1;
+    } else if (o2sat! > 100) {
+      print("High o2 level");
+      alert_message += 'O2 sats High : $o2sat ,';
+      count = count + 1;
+    }
+    if (temp! < 89.6) {
+      print("low Temperature");
+      alert_message += 'Temperature Low : $temp ,';
+      count = count + 1;
+    } else if (temp! > 100.4) {
+      print("High temperature");
+      alert_message += 'Temperature High : $temp ,';
+      count = count + 1;
+    }
+
+
+    if (activity! == 'low') {
+      alert_message += 'Low Activity level ,';
+      count = count + 1;
+    }
+    if (sleepcycle! == 'low' || sleepcycle! == 'high') {
+      alert_message += 'Sleep cycle irregular : $sleepcycle,';
+      count = count + 1;
+    }
+    if (foodintake! == 'low') {
+      alert_message += 'Food intake Low,';
+      count = count + 1;
+    }
+    if (waterintake! == 'low' || waterintake! == 'high') {
+      alert_message += 'Abnormal Water Intake : $waterintake,';
+      count = count + 1;
+    }
+    if (motion != 'low' || motion != 'high') {
+      alert_message += 'Motion Ouput abnormal : $motion,';
+      count = count + 1;
+    }
+    if (urine! == 'low' || urine == 'high') {
+      alert_message += 'Urine output abnormal : $urine,';
+      count = count + 1;
+    }
+    if (count > 2 && count <= 5) {
+      print("The condition is moderate level of risk :Alert to patient");
+      print("The condition is moderate level of risk:Alert to doctor");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'Moderate', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    } else if (count > 5) {
+      print("The condition is highly at risk :Alert to patient");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'High', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    }
+    //
+  }
+
+  Future<void> findAlert_HyperTension() async {
+    int count = 0;
+    String? alert_message = 'Existing Health Condition : Hypertension , ';
+
+    if (bp_dias! < 60 && bp_sys! < 90) {
+      print("Low Risk Alert: BP is LOW");
+      count = count + 1;
+      alert_message += 'BP Low : $bp_sys/$bp_dias ,';
+    } else if (bp_dias! > 90 && bp_sys! > 140) {
+      print("Low Risk Alert: BP is HIGH");
+      count = count + 1;
+      alert_message += 'BP High : $bp_sys/$bp_dias ,';
+    }
+    if (sugar! < 70) {
+      print("Low sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level Low : $sugar ,';
+    } else if (sugar! > 200) {
+      print("High sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level High : $sugar ,';
+    }
+    if (o2sat! < 95) {
+      print("Low oxygen level");
+      count = count + 1;
+      alert_message += 'O2 sats Low : $o2sat ,';
+    } else if (o2sat! > 100) {
+      print("High o2 level");
+      count = count + 1;
+      alert_message += 'O2 sats High : $o2sat ,';
+    }
+    if (temp! < 95) {
+      print("low Temperature");
+      count = count + 1;
+      alert_message += 'Temperature Low : $temp ,';
+    } else if (temp! > 100.4) {
+      print("High temperature");
+      count = count + 1;
+      alert_message += 'Temperature High : $temp ,';
+    }
+  
+    if (activity! == 'low') {
+      alert_message += 'Low Activity level ,';
+      count = count + 1;
+    }
+    if (sleepcycle! == 'low' || sleepcycle! == 'high') {
+      alert_message += 'Sleep cycle irregular : $sleepcycle,';
+      count = count + 1;
+    }
+    if (foodintake! == 'low') {
+      alert_message += 'Food intake Low,';
+      count = count + 1;
+    }
+    if (waterintake! == 'low' || waterintake! == 'high') {
+      alert_message += 'Abnormal Water Intake : $waterintake,';
+      count = count + 1;
+    }
+    if (motion != 'low' || motion != 'high') {
+      alert_message += 'Motion Ouput abnormal : $motion,';
+      count = count + 1;
+    }
+    if (urine! == 'low' || urine == 'high') {
+      count = count + 1;
+      alert_message += 'Urine output abnormal : $urine,';
+    }
+    if (count > 2 && count <= 5) {
+      print("The condition is moderate level of risk :Alert to patient");
+      print("The condition is moderate level of risk:Alert to doctor");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'Moderate', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    } else if (count > 5) {
+      print("The condition is highly at risk :Alert to patient");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'High', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    }
+    //
+    //
+  }
+
+  Future<void> findAlert_diabetes() async {
+    int count = 0;
+    String? alert_message = 'Existing Health Condition : Diabetes , ';
+   
+    if (bp_dias! < 60 && bp_sys! < 90) {
+      print("Low Risk Alert: BP is LOW");
+      count = count + 1;
+      alert_message += 'BP Low : $bp_sys/$bp_dias ,';
+    } else if (bp_dias! > 80 && bp_sys! > 130) {
+      print("Low Risk Alert: BP is HIGH");
+      count = count + 1;
+      alert_message += 'BP High : $bp_sys/$bp_dias ,';
+    }
+    if (sugar! < 70) {
+      print("Low sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level Low : $sugar ,';
+    } else if (sugar! > 130) {
+      print("High sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level High : $sugar ,';
+    }
+    if (o2sat! < 95) {
+      print("Low oxygen level");
+      count = count + 1;
+      alert_message += 'O2 sats Low : $o2sat ,';
+    } else if (o2sat! > 100) {
+      print("High o2 level");
+      count = count + 1;
+      alert_message += 'O2 sats High : $o2sat ,';
+    }
+    if (temp! < 96.8) {
+      print("low Temperature");
+      count = count + 1;
+      alert_message += 'Temperature Low : $temp ,';
+    } else if (temp! > 100.4) {
+      print("High temperature");
+      count = count + 1;
+      alert_message += 'Temperature High : $temp ,';
+    }
+
+ 
+    if (activity! == 'low') {
+      alert_message += 'Low Activity level ,';
+      count = count + 1;
+    }
+    if (sleepcycle! == 'low' || sleepcycle! == 'high') {
+      alert_message += 'Sleep cycle irregular : $sleepcycle,';
+      count = count + 1;
+    }
+    if (foodintake! == 'low') {
+      alert_message += 'Food intake Low,';
+      count = count + 1;
+    }
+    if (waterintake! == 'low' || waterintake! == 'high') {
+      alert_message += 'Abnormal Water Intake : $waterintake,';
+      count = count + 1;
+    }
+    if (motion != 'low' || motion != 'high') {
+      alert_message += 'Motion Ouput abnormal : $motion,';
+      count = count + 1;
+    }
+    if (urine! == 'low' || urine == 'high') {
+      count = count + 1;
+      alert_message += 'Urine output abnormal : $urine,';
+    }
+    if (count > 2 && count <= 5) {
+      print("The condition is moderate level of risk :Alert to patient");
+      print("The condition is moderate level of risk:Alert to doctor");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'Moderate', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    } else if (count > 5) {
+      print("The condition is highly at risk :Alert to patient");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'High', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    }
+    //
+    //
+  }
+
+  Future<void> findAlert_alzheimers() async {
+    int count = 0;
+    String? alert_message = 'Existing Health Condition : Alzheimers , ';
+
+    if (bp_dias! < 60 && bp_sys! < 90) {
+      print("Low Risk Alert: BP is LOW");
+      count = count + 1;
+      alert_message += 'BP Low : $bp_sys/$bp_dias ,';
+    } else if (bp_dias! > 80 && bp_sys! > 130) {
+      print("Low Risk Alert: BP is HIGH");
+      count = count + 1;
+      alert_message += 'BP High : $bp_sys/$bp_dias ,';
+    }
+    if (sugar! < 70) {
+      print("Low sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level Low : $sugar ,';
+    } else if (sugar! > 130) {
+      print("High sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level High : $sugar ,';
+    }
+    if (o2sat! < 95) {
+      print("Low oxygen level");
+      count = count + 1;
+      alert_message += 'O2 sats Low : $o2sat ,';
+    } else if (o2sat! > 100) {
+      print("High o2 level");
+      count = count + 1;
+      alert_message += 'O2 sats High : $o2sat ,';
+    }
+    if (temp! < 96.8) {
+      print("low Temperature");
+      count = count + 1;
+      alert_message += 'Temperature Low : $temp ,';
+    } else if (temp! > 100.4) {
+      print("High temperature");
+      count = count + 1;
+      alert_message += 'Temperature High: $temp ,';
+    }
+
+    if (activity! == 'low') {
+      alert_message += 'Low Activity level ,';
+      count = count + 1;
+    }
+    if (sleepcycle! == 'low' || sleepcycle! == 'high') {
+      alert_message += 'Sleep cycle irregular : $sleepcycle,';
+      count = count + 1;
+    }
+    if (foodintake! == 'low') {
+      alert_message += 'Food intake Low,';
+      count = count + 1;
+    }
+    if (waterintake! == 'low' || waterintake! == 'high') {
+      alert_message += 'Abnormal Water Intake : $waterintake,';
+      count = count + 1;
+    }
+    if (motion != 'low' || motion != 'high') {
+      alert_message += 'Motion Ouput abnormal : $motion,';
+      count = count + 1;
+    }
+    if (urine! == 'low' || urine == 'high') {
+      count = count + 1;
+      alert_message += 'Urine output abnormal : $urine,';
+    }
+    if (count > 2 && count <= 5) {
+      print("The condition is moderate level of risk :Alert to patient");
+      print("The condition is moderate level of risk:Alert to doctor");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'Moderate', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    } else if (count > 5) {
+      print("The condition is highly at risk :Alert to patient");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'High', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    }
+    //
+    //
+  }
+
+  Future<void> findAlert_kidneyFailure() async {
+    int count = 0;
+    String? alert_message = 'Existing Health Condition : Kidney Failure , ';
+    if (bp_dias! < 60 && bp_sys! < 90) {
+      print("Low Risk Alert: BP is LOW");
+      count = count + 1;
+      alert_message += 'BP Low : $bp_sys/$bp_dias ,';
+    } else if (bp_dias! > 80 && bp_sys! > 130) {
+      print("Low Risk Alert: BP is HIGH");
+      count = count + 1;
+      alert_message += 'BP High : $bp_sys/$bp_dias ,';
+    }
+    if (sugar! < 70) {
+      print("Low sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level Low : $sugar ,';
+    } else if (sugar! > 130) {
+      print("High sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level High : $sugar ,';
+    }
+    if (o2sat! < 90) {
+      print("Low oxygen level");
+      count = count + 1;
+      alert_message += 'O2 sats Low : $o2sat ,';
+    } else if (o2sat! > 100) {
+      print("High o2 level");
+      count = count + 1;
+      alert_message += 'O2 sats High : $o2sat ,';
+    }
+    if (temp! < 96.8) {
+      print("low Temperature");
+      count = count + 1;
+      alert_message += 'Temperature Low : $temp ,';
+    } else if (temp! > 100.4) {
+      print("High temperature");
+      count = count + 1;
+      alert_message += 'Temperature High : $temp ,';
+    }
+
+    if (activity! == 'low') {
+      alert_message += 'Low Activity level ,';
+      count = count + 1;
+    }
+    if (sleepcycle! == 'low' || sleepcycle! == 'high') {
+      alert_message += 'Sleep cycle irregular : $sleepcycle,';
+      count = count + 1;
+    }
+    if (foodintake! == 'low') {
+      alert_message += 'Food intake Low,';
+      count = count + 1;
+    }
+    if (waterintake! == 'low' || waterintake! == 'high') {
+      alert_message += 'Abnormal Water Intake : $waterintake,';
+      count = count + 1;
+    }
+    if (motion != 'low' || motion != 'high') {
+      alert_message += 'Motion Ouput abnormal : $motion,';
+      count = count + 1;
+    }
+    if (urine! == 'low' || urine == 'high') {
+      count = count + 1;
+      alert_message += 'Urine output abnormal : $urine,';
+    }
+    if (count > 2 && count <= 5) {
+      print("The condition is moderate level of risk :Alert to patient");
+      print("The condition is moderate level of risk:Alert to doctor");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'Moderate', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    } else if (count > 5) {
+      print("The condition is highly at risk :Alert to patient");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'High', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    }
+    //
+    //
+  }
+
+  Future<void> findAlert_cholesterol() async {
+    int count = 0;
+    String? alert_message = 'Existing Health Condition : Cholesterol , ';
+
+    if (bp_dias! < 60 && bp_sys! < 90) {
+      print("Low Risk Alert: BP is LOW");
+      count = count + 1;
+      alert_message += 'BP Low : $bp_sys/$bp_dias ,';
+    } else if (bp_dias! > 80 && bp_sys! > 120) {
+      print("Low Risk Alert: BP is HIGH");
+      count = count + 1;
+      alert_message += 'BP High : $bp_sys/$bp_dias ,';
+    }
+    if (sugar! < 70) {
+      print("Low sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level Low : $sugar ,';
+    } else if (sugar! > 100) {
+      print("High sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level High : $sugar ,';
+    }
+    if (o2sat! < 95) {
+      print("Low oxygen level");
+      count = count + 1;
+      alert_message += 'O2 sats Low : $o2sat ,';
+    } else if (o2sat! > 100) {
+      print("High o2 level");
+      count = count + 1;
+      alert_message += 'O2 sats High : $o2sat ,';
+    }
+    if (temp! < 96.8) {
+      print("low Temperature");
+      count = count + 1;
+      alert_message += 'Temperature Low : $temp ,';
+    } else if (temp! > 98.6) {
+      print("High temperature");
+      count = count + 1;
+      alert_message += 'Temperature High : $temp ,';
+    }
+
+    if (activity! == 'low') {
+      alert_message += 'Low Activity level ,';
+      count = count + 1;
+    }
+    if (sleepcycle! == 'low' || sleepcycle! == 'high') {
+      alert_message += 'Sleep cycle irregular : $sleepcycle,';
+      count = count + 1;
+    }
+    if (foodintake! == 'low') {
+      alert_message += 'Food intake Low,';
+      count = count + 1;
+    }
+    if (waterintake! == 'low' || waterintake! == 'high') {
+      alert_message += 'Abnormal Water Intake : $waterintake,';
+      count = count + 1;
+    }
+    if (motion != 'low' || motion != 'high') {
+      alert_message += 'Motion Ouput abnormal : $motion,';
+      count = count + 1;
+    }
+    if (urine! == 'low' || urine == 'high') {
+      count = count + 1;
+      alert_message += 'Urine output abnormal : $urine,';
+    }
+    if (count > 2 && count <= 5) {
+      print("The condition is moderate level of risk :Alert to patient");
+      print("The condition is moderate level of risk:Alert to doctor");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'Moderate', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    } else if (count > 5) {
+      print("The condition is highly at risk :Alert to patient");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'High', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    }
+    //
+
+    //
+  }
+
+  Future<void> findAlert_arithritis() async {
+    int count = 0;
+    String? alert_message = 'Existing Health Condition : Arithritis , ';
+    if (bp_dias! < 60 && bp_sys! < 90) {
+      print("Low Risk Alert: BP is LOW");
+      count = count + 1;
+      alert_message += 'BP Low : $bp_sys/$bp_dias ,';
+    } else if (bp_dias! > 80 && bp_sys! > 120) {
+      print("Low Risk Alert: BP is HIGH");
+      count = count + 1;
+      alert_message += 'BP High : $bp_sys/$bp_dias ,';
+    }
+    if (sugar! < 70) {
+      print("Low sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level Low : $sugar ,';
+    } else if (sugar! > 100) {
+      print("High sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level High : $sugar ,';
+    }
+    if (o2sat! < 95) {
+      print("Low oxygen level");
+      count = count + 1;
+      alert_message += 'O2 sats Low : $o2sat ,';
+    } else if (o2sat! > 100) {
+      print("High o2 level");
+      count = count + 1;
+      alert_message += 'O2 sats High: $o2sat ,';
+    }
+    if (temp! < 96.8) {
+      print("low Temperature");
+      count = count + 1;
+      alert_message += 'Temperature Low : $temp ,';
+    } else if (temp! > 98.6) {
+      print("High temperature");
+      count = count + 1;
+      alert_message += 'Temperature High: $temp ,';
+    }
+
+    if (activity! == 'low') {
+      alert_message += 'Low Activity level ,';
+      count = count + 1;
+    }
+    if (sleepcycle! == 'low' || sleepcycle! == 'high') {
+      alert_message += 'Sleep cycle irregular : $sleepcycle,';
+      count = count + 1;
+    }
+    if (foodintake! == 'low') {
+      alert_message += 'Food intake Low,';
+      count = count + 1;
+    }
+    if (waterintake! == 'low' || waterintake! == 'high') {
+      alert_message += 'Abnormal Water Intake : $waterintake,';
+      count = count + 1;
+    }
+    if (motion != 'low' || motion != 'high') {
+      alert_message += 'Motion Ouput abnormal : $motion,';
+      count = count + 1;
+    }
+    if (urine! == 'low' || urine == 'high') {
+      count = count + 1;
+      alert_message += 'Urine output abnormal : $urine,';
+    }
+    if (count > 2 && count <= 5) {
+      print("The condition is moderate level of risk :Alert to patient");
+      print("The condition is moderate level of risk:Alert to doctor");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'Moderate', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    } else if (count > 5) {
+      print("The condition is highly at risk :Alert to patient");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'High', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    }
+    //
+    //
+  }
+
+  Future<void> findAlert_heartdisease() async {
+    int count = 0;
+    String? alert_message = 'Existing Health Condition : Heart Disease , ';
+    if (bp_dias! < 60 && bp_sys! < 90) {
+      print("Low Risk Alert: BP is LOW");
+      count = count + 1;
+      alert_message += 'BP Low : $bp_sys/$bp_dias ,';
+    } else if (bp_dias! > 80 && bp_sys! > 130) {
+      print("Low Risk Alert: BP is HIGH");
+      count = count + 1;
+      alert_message += 'BP High : $bp_sys/$bp_dias ,';
+    }
+    if (sugar! < 70) {
+      print("Low sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level Low : $sugar ,';
+    } else if (sugar! > 180) {
+      print("High sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level High : $sugar ,';
+    }
+    if (o2sat! < 95) {
+      print("Low oxygen level");
+      count = count + 1;
+      alert_message += 'O2 sats Low : $o2sat ,';
+    } else if (o2sat! > 100) {
+      print("High o2 level");
+      count = count + 1;
+      alert_message += 'O2 sats High : $o2sat ,';
+    }
+    if (temp! < 96.8) {
+      print("low Temperature");
+      count = count + 1;
+      alert_message += 'Temperature Low : $temp ,';
+    } else if (temp! > 98.6) {
+      print("High temperature");
+      count = count + 1;
+      alert_message += 'Temperature High : $temp ,';
+    }
+
+    if (activity! == 'low') {
+      alert_message += 'Low Activity level ,';
+      count = count + 1;
+    }
+    if (sleepcycle! == 'low' || sleepcycle! == 'high') {
+      alert_message += 'Sleep cycle irregular : $sleepcycle,';
+      count = count + 1;
+    }
+    if (foodintake! == 'low') {
+      alert_message += 'Food intake Low,';
+      count = count + 1;
+    }
+    if (waterintake! == 'low' || waterintake! == 'high') {
+      alert_message += 'Abnormal Water Intake : $waterintake,';
+      count = count + 1;
+    }
+    if (motion != 'low' || motion != 'high') {
+      alert_message += 'Motion Ouput abnormal : $motion,';
+      count = count + 1;
+    }
+    if (urine! == 'low' || urine == 'high') {
+      count = count + 1;
+      alert_message += 'Urine output abnormal : $urine,';
+    }
+    if (count > 2 && count <= 5) {
+      print("The condition is moderate level of risk :Alert to patient");
+      print("The condition is moderate level of risk:Alert to doctor");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'Moderate', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    } else if (count > 5) {
+      print("The condition is highly at risk :Alert to patient");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'High', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    }
+    //
+
+    //
+  }
+
+  Future<void> findAlert_depression() async {
+    int count = 0;
+    String? alert_message = 'Existing Health Condition : Depression , ';
+    if (bp_dias! < 60 && bp_sys! < 90) {
+      print("Low Risk Alert: BP is LOW");
+      count = count + 1;
+      alert_message += 'BP Low : $bp_sys/$bp_dias ,';
+    } else if (bp_dias! > 80 && bp_sys! > 120) {
+      print("Low Risk Alert: BP is HIGH");
+      count = count + 1;
+      alert_message += 'BP High : $bp_sys/$bp_dias ,';
+    }
+    if (sugar! < 70) {
+      print("Low sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level Low : $sugar ,';
+    } else if (sugar! > 100) {
+      print("High sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level High : $sugar ,';
+    }
+    if (o2sat! < 95) {
+      print("Low oxygen level");
+      count = count + 1;
+      alert_message += 'O2 sats Low : $o2sat ,';
+    } else if (o2sat! > 100) {
+      print("High o2 level");
+      count = count + 1;
+      alert_message += 'O2 sats High : $o2sat ,';
+    }
+    if (temp! < 96.8) {
+      print("low Temperature");
+      count = count + 1;
+      alert_message += 'Temperature Low : $temp ,';
+    } else if (temp! > 98.6) {
+      print("High temperature");
+      count = count + 1;
+      alert_message += 'Temperature High : $temp ,';
+    }
+
+    if (activity! == 'low') {
+      alert_message += 'Low Activity level ,';
+      count = count + 1;
+    }
+    if (sleepcycle! == 'low' || sleepcycle! == 'high') {
+      alert_message += 'Sleep cycle irregular : $sleepcycle,';
+      count = count + 1;
+    }
+    if (foodintake! == 'low') {
+      alert_message += 'Food intake Low,';
+      count = count + 1;
+    }
+    if (waterintake! == 'low' || waterintake! == 'high') {
+      alert_message += 'Abnormal Water Intake : $waterintake,';
+      count = count + 1;
+    }
+    if (motion != 'low' || motion != 'high') {
+      alert_message += 'Motion Ouput abnormal : $motion,';
+      count = count + 1;
+    }
+    if (urine! == 'low' || urine == 'high') {
+      count = count + 1;
+      alert_message += 'Urine output abnormal : $urine,';
+    }
+    if (count > 2 && count <= 5) {
+      print("The condition is moderate level of risk :Alert to patient");
+      print("The condition is moderate level of risk:Alert to doctor");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'Moderate', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    } else if (count > 5) {
+      print("The condition is highly at risk :Alert to patient");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'High', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    }
+    //
+
+    //
+  }
+
+  Future<void> findAlert_pulmonarydisease() async {
+    int count = 0;
+    String? alert_message = 'Existing Health Condition : Pulmonary Disease, ';
+    if (bp_dias! < 60 && bp_sys! < 90) {
+      print("Low Risk Alert: BP is LOW");
+      count = count + 1;
+      alert_message += 'BP Low : $bp_sys/$bp_dias ,';
+    } else if (bp_dias! > 80 && bp_sys! > 130) {
+      print("Low Risk Alert: BP is HIGH");
+      count = count + 1;
+      alert_message += 'BP High : $bp_sys/$bp_dias ,';
+    }
+    if (sugar! < 70) {
+      print("Low sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level Low : $sugar ,';
+    } else if (sugar! > 140) {
+      print("High sugar level");
+      count = count + 1;
+      alert_message += 'Sugar Level High : $sugar ,';
+    }
+    if (o2sat! < 90) {
+      print("Low oxygen level");
+      count = count + 1;
+      alert_message += 'O2 sats Low : $o2sat ,';
+    } else if (o2sat! > 95) {
+      print("High o2 level");
+      count = count + 1;
+      alert_message += 'O2 sats High: $o2sat ,';
+    }
+    if (temp! < 96.8) {
+      print("low Temperature");
+      count = count + 1;
+      alert_message += 'Temperature Low : $temp ,';
+    } else if (temp! > 98.6) {
+      print("High temperature");
+      count = count + 1;
+      alert_message += 'Temperature High : $temp ,';
+    }
+
+    if (activity! == 'low') {
+      alert_message += 'Low Activity level ,';
+      count = count + 1;
+    }
+    if (sleepcycle! == 'low' || sleepcycle! == 'high') {
+      alert_message += 'Sleep cycle irregular : $sleepcycle,';
+      count = count + 1;
+    }
+    if (foodintake! == 'low') {
+      alert_message += 'Food intake Low,';
+      count = count + 1;
+    }
+    if (waterintake! == 'low' || waterintake! == 'high') {
+      alert_message += 'Abnormal Water Intake : $waterintake,';
+      count = count + 1;
+    }
+    if (motion != 'low' || motion != 'high') {
+      alert_message += 'Motion Ouput abnormal : $motion,';
+      count = count + 1;
+    }
+    if (urine! == 'low' || urine == 'high') {
+      count = count + 1;
+      alert_message += 'Urine output abnormal : $urine,';
+    }
+    if (count > 2 && count <= 5) {
+      print("The condition is moderate level of risk :Alert to patient");
+      print("The condition is moderate level of risk:Alert to doctor");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'Moderate', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    } else if (count > 5) {
+      print("The condition is highly at risk :Alert to patient");
+      AlertModel alertModel =
+          AlertModel(alert_nature: 'High', alert_message: alert_message);
+      DatabaseService databaseService = DatabaseService();
+      databaseService.addalertdata(alertModel, id);
+    }
+    //
+    //
+  }
+}
+
+       
+\end{verbatim}
+
+
+
+\newpage
+
+\pagenumbering{roman}
+\setcounter{page}{4}
+
+
+\newpage
+\end{appendices}
+\end{document}
+

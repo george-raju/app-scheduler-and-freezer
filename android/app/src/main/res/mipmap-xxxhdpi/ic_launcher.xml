@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Background -->
+    <path
+        android:fillColor="#6C63FF"
+        android:pathData="M0,0h48v48H0z"/>
+    <!-- Snowflake -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,8 L24,40 M14,14 L34,34 M34,14 L14,34"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"/>
+</vector>
